@@ -84,8 +84,8 @@ All nine command topics have been studied. Some assigned practical outputs remai
 
 ## Study Materials
 
-- [DNS Command Handbook](DNS_Command_Handbook.docx)
-- [DNS Lab 01 — Detailed Study Guide](DNS_Lab_1_Study_Guide.docx)
+- [DNS Command Handbook](DNS_Command_Handbook_Plain.docx)
+- [DNS Lab 01 — Detailed Study Guide](DNS_Lab_1_Study_Guide_Plain.docx)
 
 ## Laboratory Environment
 
